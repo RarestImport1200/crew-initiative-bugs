@@ -1,0 +1,59 @@
+name: Bug report
+description: Something the crew did wrong (or didn't do)
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! Please press **F3** in the game, type `crewinitiative_bugreport` and attach the ZIP below - that's what makes a bug fixable.
+  - type: input
+    id: version
+    attributes:
+      label: Mod version
+      description: See the Workshop page's change notes or the mod list (e.g. 1.1.2).
+      placeholder: "1.1.2"
+    validations:
+      required: true
+  - type: dropdown
+    id: order
+    attributes:
+      label: Which order?
+      multiple: true
+      options:
+        - Mining / Harvesting
+        - Escort
+        - Clear cave
+        - Field medic
+        - Abandoned outpost (clear / loot)
+        - Wreck (clear / loot)
+        - Beacon station (loot / activate)
+        - Loot corpses
+        - Loot marked items
+        - Command wheel / orders don't show up
+        - Something automatic (airlock, gear return, doors ...)
+        - Crash / error message
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you order, what did the bots do, what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: sub
+    attributes:
+      label: Submarine
+      description: Name - and a Workshop link if it's a mod sub.
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods
+      description: Especially ones that change bots (Kubek's Advanced AI, ...). The ZIP lists them too.
+  - type: textarea
+    id: zip
+    attributes:
+      label: Bug report ZIP
+      description: Drag the CrewInitiative_bugreport_....zip from the mod folder in here. Screenshots are welcome too.
