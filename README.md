@@ -17,7 +17,6 @@ Even better, if you can reproduce it: type `crewinitiative_trace on` before, the
 
 ## Good to know
 
-- Singleplayer only. Multiplayer is not supported.
 - Other mods that change how bots behave can clash. Please list them (the ZIP does that for you). Kubek's Advanced AI is tested together with this mod.
 - Mod submarines and mod wrecks: please name them (and link the Workshop page) – most problems there come from the sub's airlock layout.
 - Ideas and wishes are welcome too: *Feature request*.
