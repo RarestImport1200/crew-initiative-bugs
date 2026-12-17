@@ -1,24 +1,42 @@
-# Crew Initiative – Expeditions: bug reports
+# Crew Initiative – Expeditions: bugs, ideas, questions
 
-Bug tracker for the Barotrauma mod **[Crew Initiative – Expeditions](https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015)**.
+This is the place for everything about the Barotrauma mod **[Crew Initiative – Expeditions](https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015)**. A free GitHub account is enough.
 
-This repository holds no mod files – only the reports. Get the mod on the Steam Workshop.
+| I want to ... | Go here |
+|---|---|
+| report a bug | [Bug report](../../issues/new?template=bug_report.yml) |
+| suggest something | [Idea](../../issues/new?template=feature_request.yml) |
+| know how something works | [FAQ](FAQ.md) |
+| get the mod | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015) |
+
+This repository holds no mod files, only the reports.
+
+## Look here first
+
+- **An order is missing from the wheel?** The wheel only shows what makes sense right now: wreck orders near a wreck, mining with ore in range. The setting *Always show all orders in the wheel* shows everything.
+- **A bot doesn't do it?** He tells you why over the radio.
+- **Where are the settings?** Settings > Mod Settings > Crew Initiative.
+- **They won't touch the friendly station?** On purpose. The two *Raid* settings allow it, they are off by default.
+
+More answers: [FAQ](FAQ.md).
 
 ## How to report a bug
 
-1. In the game press **F3** and type `crewinitiative_bugreport` right after it happened (you can add a short note: `crewinitiative_bugreport miner stuck at the airlock`).
-   The mod packs its log, the round summary and your settings into one ZIP and tells you where it is (the mod folder).
-2. Open a **[new issue](../../issues/new/choose)** → *Bug report*.
-3. Say in a few words what you ordered, what happened and what you expected – and drag the ZIP into the text field.
+1. Right after it happened, press **F3** and type `crewinitiative_bugreport`. You can add a short note: `crewinitiative_bugreport miner stuck at the airlock`.
+   The mod packs its log, the round summary and your mod settings into one ZIP and tells you where it is (in the mod's folder).
+2. Open a **[bug report](../../issues/new?template=bug_report.yml)**.
+3. Say in one or two sentences what you ordered, what happened and what you expected, and drag the ZIP into the form.
 
-That ZIP is what makes a bug fixable. Without it I can mostly only guess.
+The ZIP shows what your crew was doing at that moment. Without it there is usually no way to find the cause.
 
-Even better, if you can reproduce it: type `crewinitiative_trace on` before, then make the report. With `crewinitiative_nav` the mod's map of the place goes into the ZIP as well (useful when bots take a strange way).
+**The game crashed?** Attach `CrewInitiative_log.txt` from the mod's folder instead, together with the crash message.
+
+**Can you make it happen again?** Type `crewinitiative_trace on` first, let it happen, then make the report. If bots take a strange way, type `crewinitiative_nav` before the report: the mod's map of the place goes into the ZIP as well.
+
+**Multiplayer:** the bots think on the server, so the server's report is the one that helps. If you joined somebody's game, please ask the host for it.
 
 ## Good to know
 
-- Other mods that change how bots behave can clash. Please list them (the ZIP does that for you). Kubek's Advanced AI is tested together with this mod.
-- Mod submarines and mod wrecks: please name them (and link the Workshop page) – most problems there come from the sub's airlock layout.
-- Ideas and wishes are welcome too: *Feature request*.
-
-No GitHub account? The **Bug reports** discussion on the Workshop page works as well.
+- One report per bug, please, and have a look whether it is [already there](../../issues?q=is%3Aissue).
+- Other mods: the ZIP lists them for you. Kubek's Advanced AI and Home & Harbor are tested together with this mod. Other mods that change how bots behave can clash.
+- Submarines and wrecks from the Workshop: please add the link. Most problems there come from the way the airlock is built.

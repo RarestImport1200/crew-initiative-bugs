@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
+  - name: FAQ
+    url: https://github.com/RarestImport1200/crew-initiative-bugs/blob/main/FAQ.md
+    about: How the orders, the wheel and the settings work.
   - name: Steam Workshop page
     url: https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015
-    about: Get the mod, read the change notes, or post in the discussions there.
+    about: Get the mod and read the change notes.

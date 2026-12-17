@@ -5,13 +5,15 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks! Please press **F3** in the game, type `crewinitiative_bugreport` and attach the ZIP below - that's what makes a bug fixable.
+        Thanks! Please press **F3** in the game right after it happened, type `crewinitiative_bugreport` and drag the ZIP into the field below. Without it there is usually no way to find the cause.
+
+        An order is missing, or a bot refuses? The [FAQ](https://github.com/RarestImport1200/crew-initiative-bugs/blob/main/FAQ.md) may have the answer.
   - type: input
     id: version
     attributes:
       label: Mod version
-      description: See the Workshop page's change notes or the mod list (e.g. 1.1.2).
-      placeholder: "1.1.2"
+      description: You find it in the game's mod list.
+      placeholder: "2.1.0"
     validations:
       required: true
   - type: dropdown
@@ -23,13 +25,19 @@ body:
         - Mining / Harvesting
         - Escort
         - Clear cave
+        - Hunt
         - Field medic
+        - Arrest / Bring prisoners
         - Abandoned outpost (clear / loot)
+        - Raid on a friendly station
         - Wreck (clear / loot)
-        - Beacon station (loot / activate)
+        - Beacon station (clear / loot / activate)
         - Loot corpses
         - Loot marked items
+        - Repair hull from outside
+        - Retreat
         - Command wheel / orders don't show up
+        - Settings
         - Something automatic (airlock, gear return, doors ...)
         - Crash / error message
         - Other
@@ -42,6 +50,15 @@ body:
       description: What did you order, what did the bots do, what did you expect?
     validations:
       required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Singleplayer or multiplayer?
+      options:
+        - Singleplayer
+        - Multiplayer, I am the host
+        - Multiplayer, dedicated server
+        - Multiplayer, I joined somebody's game
   - type: input
     id: sub
     attributes:
@@ -51,9 +68,9 @@ body:
     id: mods
     attributes:
       label: Other mods
-      description: Especially ones that change bots (Kubek's Advanced AI, ...). The ZIP lists them too.
+      description: The ZIP lists them - only needed if you can't attach one.
   - type: textarea
     id: zip
     attributes:
       label: Bug report ZIP
-      description: Drag the CrewInitiative_bugreport_....zip from the mod folder in here. Screenshots are welcome too.
+      description: Drag the CrewInitiative_bugreport_....zip from the mod folder in here and wait until the upload is done. Screenshots are welcome too.
