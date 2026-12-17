@@ -1,6 +1,6 @@
 # Crew Initiative – Expeditions: bug reports
 
-Bug tracker for the Barotrauma mod **[Crew Initiative – Expeditions](https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015)** (singleplayer).
+Bug tracker for the Barotrauma mod **[Crew Initiative – Expeditions](https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015)**.
 
 This repository holds no mod files – only the reports. Get the mod on the Steam Workshop.
 
