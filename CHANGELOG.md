@@ -2,7 +2,23 @@
 
 Every released version of [Crew Initiative – Expeditions](https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015), the newest first. Found a bug or have an idea? [Open a report](../../issues/new/choose).
 
-[2.1.0](#210) · [2.0.2](#202) · [2.0.1](#201) · [2.0.0](#200) · [1.2.4](#124) · [1.2.3](#123) · [1.2.2](#122) · [1.2.1](#121) · [1.2.0](#120) · [1.1.3](#113) · [1.1.2](#112) · [1.1.1](#111) · [1.1.0](#110) · [1.0.3](#103) · [1.0.2](#102) · [1.0.1](#101) · [1.0.0](#100)
+[2.1.1](#211) · [2.1.0](#210) · [2.0.2](#202) · [2.0.1](#201) · [2.0.0](#200) · [1.2.4](#124) · [1.2.3](#123) · [1.2.2](#122) · [1.2.1](#121) · [1.2.0](#120) · [1.1.3](#113) · [1.1.2](#112) · [1.1.1](#111) · [1.1.0](#110) · [1.0.3](#103) · [1.0.2](#102) · [1.0.1](#101) · [1.0.0](#100)
+
+## 2.1.1
+
+**Hotfix: rescue, medic and security – 17 Dec 2026**
+
+### Fixed
+
+- **Rescue** - the doors on the way to your boat are opened for freed hostages. Before, they often stayed behind in the cleared station because they could not open them.
+- **Field medic** - medicine that doesn't stack no longer fills every pocket; one kind takes two pockets at most. Medicine that would hurt the patient when it goes wrong is only used by somebody skilled enough for it.
+- **Husk infection** - the field medic gives the cure earlier, before it is too late.
+- **Security** - officers with a gun that is too heavy for them no longer freeze with the trigger held down and shoot their own crew.
+- **Creatures on board** - unarmed officers fetch their guns first, unless the creature is right at them. Officers no longer leave without a gun because it could not be reached for a moment.
+- **Clear wreck** - a wreck with nothing alive in it is no longer "cleared" at once. The officers go in and open its shut doors first.
+- **Automatic retreat** - everybody gets their order back once they are on board and it is quiet again. A retreat you order yourself stays a retreat.
+
+Server and players need the same version.
 
 ## 2.1.0
 
