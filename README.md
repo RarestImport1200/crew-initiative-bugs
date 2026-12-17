@@ -7,7 +7,7 @@ This is the place for everything about the Barotrauma mod **[Crew Initiative –
 | report a bug | [Bug report](../../issues/new?template=bug_report.yml) |
 | suggest something | [Idea](../../issues/new?template=feature_request.yml) |
 | know how something works | [FAQ](FAQ.md) |
-| read what changed in 2.0.0 | [2.0.0 – The Multiplayer Update](changes/2.0.0.md) |
+| read what changed | [Changelog](CHANGELOG.md) |
 | get the mod | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015) |
 
 This repository holds no mod files, only the reports.
