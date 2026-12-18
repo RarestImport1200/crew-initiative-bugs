@@ -1,6 +1,6 @@
-# Crew Initiative – Expeditions: bugs, ideas, questions
+# Crew Initiative: bugs, ideas, questions
 
-This is the place for everything about the Barotrauma mod **[Crew Initiative – Expeditions](https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015)**. A free GitHub account is enough.
+This is the place for everything about the Barotrauma mod **[Crew Initiative](https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015)**. A free GitHub account is enough.
 
 | I want to ... | Go here |
 |---|---|
