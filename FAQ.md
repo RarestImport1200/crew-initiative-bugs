@@ -50,6 +50,10 @@ Yes, since 2.0.0 - the same mod. The server (or the host) needs it enabled, beca
 
 That is the setting *Fall back from too many*: far more creatures near the sub than the security on the mod's orders can take on, or one of the big ones (Moloch, Golden Hammerhead, Watcher, Endworm ...) right at the boat. The team waits on board for up to two minutes and leaves once it is quiet. Give more security officers an order, move the boat, or switch the setting off. The same idea, each with its own switch: *Intruders first* (a creature inside your sub comes before any trip) and *Arrest: not against too many* (more than three hostile humans per officer - nobody goes in).
 
+### They won't fight the huge thing.
+
+On purpose: Moloch, Endworm, Charybdis and their kind wipe out a team. The setting *Never fight the big ones* switches that off - then they are targets like any other creature. Leave *Fall back from too many* on if you do.
+
 ### Can the crew rob or attack a friendly station?
 
 Only if you switch it on: two settings, *Raid: loot friendly stations* and *Raid: attack friendly stations*, both off by default. With one on, "Clear outpost", "Loot outpost" and "Arrest" also work at a friendly station, and a warning asks once (Yes / No) before anybody sets out. Looting there is theft by the game's rules; an attack turns the station's guards (and whoever is armed) against you, and every wound costs reputation. The other dwellers are left alone. A station of your own is never touched. On a server only the host can order a raid.
