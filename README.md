@@ -14,9 +14,10 @@ This repository holds no mod files, only the reports.
 
 ## Look here first
 
-- **An order is missing from the wheel?** The wheel only shows what makes sense right now: wreck orders near a wreck, mining with ore in range. The setting *Always show all orders in the wheel* shows everything.
+- **An order is missing from the wheel?** The wheel only shows what makes sense right now: wreck orders near a wreck, mining with ore in range. The setting *What the command wheel shows* can show all orders, always.
 - **A bot doesn't do it?** He tells you why over the radio.
 - **Where are the settings?** Settings > Mod Settings > Crew Initiative.
+- **They should follow you?** Give them *Come with me* (Team ring).
 - **They won't touch the friendly station?** On purpose. The two *Raid* settings allow it, they are off by default.
 
 More answers: [FAQ](FAQ.md).

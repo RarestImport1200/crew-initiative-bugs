@@ -2,7 +2,52 @@
 
 Every released version of [Crew Initiative – Expeditions](https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015), the newest first. Found a bug or have an idea? [Open a report](../../issues/new/choose).
 
-[2.1.1](#211) · [2.1.0](#210) · [2.0.2](#202) · [2.0.1](#201) · [2.0.0](#200) · [1.2.4](#124) · [1.2.3](#123) · [1.2.2](#122) · [1.2.1](#121) · [1.2.0](#120) · [1.1.3](#113) · [1.1.2](#112) · [1.1.1](#111) · [1.1.0](#110) · [1.0.3](#103) · [1.0.2](#102) · [1.0.1](#101) · [1.0.0](#100)
+[2.2.0](#220) · [2.1.1](#211) · [2.1.0](#210) · [2.0.2](#202) · [2.0.1](#201) · [2.0.0](#200) · [1.2.4](#124) · [1.2.3](#123) · [1.2.2](#122) · [1.2.1](#121) · [1.2.0](#120) · [1.1.3](#113) · [1.1.2](#112) · [1.1.1](#111) · [1.1.0](#110) · [1.0.3](#103) · [1.0.2](#102) · [1.0.1](#101) · [1.0.0](#100)
+
+## 2.2.0
+
+**The Missions Update – 18 Dec 2026**
+
+### New
+
+- **New order: Come with me** (Team ring, any crew member) - the bot goes where *you* go: on board, out through the airlock, into caves, wrecks, beacon stations and docked stations. Security covers you and doesn't chase. A medic comes along as your field medic. If somebody goes down and no medic is near, one of them bandages him and brings him home. Whoever is low on air or badly hurt says so, goes home and comes back when he is fit. The order stays until you take it off. In multiplayer each player has his own followers.
+- **New order: Get ready** (Site ring, security and assistants) - the officers arm up, line up at the docking port, or at the airlock for a wreck, and *wait*. "Clear outpost", "Clear wreck" or "Arrest" to any one of the crew is the word to go: everybody who stands ready goes in with him.
+- **New order: Fetch mission items** (Collect ring, only while a salvage mission has something in range) - the crates of lost cargo, the terminal in a wreck, an artifact. For an artifact the bot takes an artifact transport case and batteries from your sub. A wreck with something hostile in it has to be cleared first. Not in alien ruins.
+- **New order: Overload the reactor** (Site ring, only at an abandoned outpost whose mission wants the reactor destroyed; mechanics, engineers, assistants) - clear the station first. The bot sets the reactor to blow, calls everybody out and comes home. Then undock.
+- **Nest missions** - "Clear cave" goes to the cave with the nest, clears it, destroys the eggs and comes home.
+- **Eggs in abandoned outposts** - "Clear outpost" destroys them too when the mission asks for it.
+- **Mineral missions** - the miners take the mission's ore first and say so when there is enough of it.
+- **Beaten enemy submarines count as wrecks** - clear them, loot them. Beaten means it lies still and is badly flooded, or nobody of its crew is on his feet any more. One that still fights is left alone.
+- **One line over the radio** when a mission's goal comes into range. What was brought home for a mission is marked "Ignore this" until the round ends.
+- **The wheel says how far away a place is.**
+- **New settings** - *What the command wheel shows* (everything in range as before, only places your crew has discovered, always all orders, or the old wheel), *The team stays together*, *Extra care for crewmates against creatures*, *Cave range* (200 m, up to 600), wild plants on the mineral scanner.
+- **Two more languages** - Japanese and Korean. Machine translated - tell me what reads wrong.
+
+### Changed
+
+- **Into a station together** - officers gear up, line up at the docking port and go in as a group, as they already did for wrecks and caves.
+- **Many creatures in a station** - the officers stay together and let them come instead of each running after one of his own.
+- **The better made weapon** is taken first (good, excellent, masterwork). Rocket and grenade launchers are never fetched.
+- **In a fight on foot** the one in front ducks when somebody behind him shoots.
+- **Way home from a cave** - the team swims home together and waits for whoever falls behind.
+
+### Fixed
+
+- **Friendly fire** - much less of it. The officers look at the line of fire all the time now and hold their fire for crewmates, hostages and station people. Nobody stands in the beam of a plasma cutter any more.
+- **Stutter** - the game hitched every second while bots were in the water and your sub was moving.
+- **Scooters** - the crew really rides them now, in narrow caves and flooded wrecks too. A bot who goes without one says why.
+- **Far caves** - bots find their way there and back. The whole team takes the same way.
+- **Air** - everybody turns for home in time: the distance to the boat counts now, not only how full the tank is.
+- **Black smokers** in the abyss - the crew swims round the hot water over them. It burned everybody who swam through.
+- **Field medic** - looks after the living before bringing home a body, keeps behind security, and takes more of the husk cure along.
+- **Officers shut in** inside a wreck pry the door on their way out open.
+- **Beacon stations** - on the station Asumus the sonar sometimes stayed off although the power was back.
+- **Guns with a launcher under the barrel** - the crew finds and reloads their magazines now. Before, it only looked for grenades.
+- **Repair hull from outside** finds holes in sloping pieces of the hull too.
+
+Everything from 2.1.1 is in it as well. Thanks to Cattoblasta, Whiskey Fool and Samurai Doge for their reports and ideas.
+
+Server and players need the same version.
 
 ## 2.1.1
 

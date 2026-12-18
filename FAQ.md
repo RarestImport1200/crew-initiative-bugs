@@ -1,14 +1,30 @@
 # Frequently asked questions
 
-For Crew Initiative 2.1.0. Not answered here? [Open a report](../../issues/new/choose).
+For Crew Initiative 2.2.0. Not answered here? [Open a report](../../issues/new/choose).
 
 ### The Crew Initiative section of the wheel is empty.
 
-The wheel only shows orders that make sense right now: Mining needs ore in range, Site needs a wreck, abandoned outpost or beacon station in range (also "Activate beacon"), Collect needs corpses, marked items or prisoners, Combat needs a cave, something hostile near the sub or somebody to arrest, Team (Escort, Field medic) is for whoever goes along. Nothing around = nothing shown. Want to see everything all the time? Mod settings → *Always show all orders in the wheel* (since 1.2.2).
+The wheel only shows orders that make sense right now: Mining needs ore in range, Site needs a wreck, abandoned outpost or beacon station in range (also "Activate beacon"), Collect needs corpses, marked items or prisoners, Combat needs a cave, something hostile near the sub or somebody to arrest, Team (Escort, Field medic, Come with me) is for whoever goes along. Nothing around = nothing shown. Want to see everything all the time? Mod settings → *What the command wheel shows*.
+
+### There is a wreck or a cave nearby, but no order for it.
+
+It is probably too far away. The settings *Wreck range* (250 m) and *Cave range* (200 m, up to 600) say how far your crew goes: park closer or raise them. If you chose "only discovered places" under *What the command wheel shows*, your crew has to know of the place first: switch your sonar to active, or come close to it.
 
 ### How do I send a team?
 
-"Team" is not a squad that follows you - it's a group of orders. Give each bot his own: miner → Mining, a security officer → Escort, a medic → Field medic. They leave together, stay together and come home together. Open the wheel *on the bot* you want (hover him or his entry in the crew list) - from the general wheel the order goes to whoever fits the job.
+"Team" is a group of orders, not a squad. Give each bot his own: miner → Mining, a security officer → Escort, a medic → Field medic. They leave together, stay together and come home together. Open the wheel *on the bot* you want (hover him or his entry in the crew list) - from the general wheel the order goes to whoever fits the job.
+
+### Can they follow me?
+
+Yes, since 2.2.0: give them *Come with me* (Team ring). They go where you go - through the airlock, into caves, wrecks and stations. Security covers you, a medic treats you on the spot, everybody else stays beside you. They need a proper diving suit to go outside. The order stays until you take it off.
+
+### Can they wait for my word before they go in?
+
+Yes, since 2.2.0: *Get ready* (Site ring). The officers arm up, line up at the docking port or the airlock and wait. "Clear outpost", "Clear wreck" or "Arrest" to any one of them sends all of them in.
+
+### What do they do for missions?
+
+Nests and eggs (*Clear cave*, *Clear outpost*), the mission's ore (*Mining*), lost cargo and artifacts (*Fetch mission items*), an abandoned outpost's reactor (*Overload the reactor*). The last two are only in the wheel while a mission asks for them. Alien ruins are not supported yet.
 
 ### "That's a job for security, not for me."
 
@@ -68,7 +84,7 @@ While a bot of the mod is right at a door without power, he holds it open, and i
 
 ### The bots don't ride their scooters.
 
-They ride in open water and in caves where there is room, never with something hostile near, and they get off right in front of ice spikes to cut them. A plain scooter needs a free inventory slot, and a charged battery cell has to be in it or on board. If another bot mod puts the scooter away when the bot is back on board, he takes one again for the next trip.
+Since 2.2.0 they ride nearly all the time in the water, in caves and flooded wrecks too. They get off when something hostile is near, right in front of ice spikes, crystal spikes and exploding mushrooms, and to work. A bot who goes without one says why over the radio. A plain scooter needs a free inventory slot, and a charged battery cell has to be in it or on board. If another bot mod puts the scooter away when the bot is back on board, he takes one again for the next trip.
 
 ### Does it work with submarines from other mods?
 
@@ -76,7 +92,7 @@ Usually yes - the mod finds the way out from how the sub is built, not from its 
 
 ### Not supported yet.
 
-Alien ruins, enemy submarines, the beacon station with the lift (Hissihiss), and the R-29 wreck while its thalamus is alive.
+Alien ruins, boarding an enemy submarine that still fights (a beaten one counts as a wreck), the beacon station with the lift (Hissihiss), and the R-29 wreck while its thalamus is alive.
 
 ### Something doesn't work.
 

@@ -13,7 +13,7 @@ body:
     attributes:
       label: Mod version
       description: You find it in the game's mod list.
-      placeholder: "2.1.0"
+      placeholder: "2.2.0"
     validations:
       required: true
   - type: dropdown
@@ -27,14 +27,18 @@ body:
         - Clear cave
         - Hunt
         - Field medic
+        - Come with me
+        - Get ready
         - Arrest / Bring prisoners
         - Abandoned outpost (clear / loot)
         - Raid on a friendly station
-        - Wreck (clear / loot)
+        - Wreck or beaten enemy submarine (clear / loot)
         - Beacon station (clear / loot / activate)
         - Loot corpses
         - Loot marked items
         - Repair hull from outside
+        - Fetch mission items
+        - Overload the reactor
         - Retreat
         - Command wheel / orders don't show up
         - Settings
