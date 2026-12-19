@@ -2,7 +2,17 @@
 
 Every released version of [Crew Initiative](https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015), the newest first. Found a bug or have an idea? [Open a report](../../issues/new/choose).
 
-[2.2.2](#222) · [2.2.1](#221) · [2.2.0](#220) · [2.1.1](#211) · [2.1.0](#210) · [2.0.2](#202) · [2.0.1](#201) · [2.0.0](#200) · [1.2.4](#124) · [1.2.3](#123) · [1.2.2](#122) · [1.2.1](#121) · [1.2.0](#120) · [1.1.3](#113) · [1.1.2](#112) · [1.1.1](#111) · [1.1.0](#110) · [1.0.3](#103) · [1.0.2](#102) · [1.0.1](#101) · [1.0.0](#100)
+[2.2.3](#223) · [2.2.2](#222) · [2.2.1](#221) · [2.2.0](#220) · [2.1.1](#211) · [2.1.0](#210) · [2.0.2](#202) · [2.0.1](#201) · [2.0.0](#200) · [1.2.4](#124) · [1.2.3](#123) · [1.2.2](#122) · [1.2.1](#121) · [1.2.0](#120) · [1.1.3](#113) · [1.1.2](#112) · [1.1.1](#111) · [1.1.0](#110) · [1.0.3](#103) · [1.0.2](#102) · [1.0.1](#101) · [1.0.0](#100)
+
+## 2.2.3
+
+**Hotfix: Arrest – 19 Dec 2026**
+
+### Fixed
+
+- **Arrest** - officers who carried a gun with ammunition (always after "Get ready") kept switching between the gun and the stun baton and shot at the people they were meant to take alive. This was in every version since 2.2.0. Now they only use stun weapons while they are taking somebody alive, and arrests are over much faster. The gun still comes out when an officer is badly hurt, as before.
+
+Server and players need the same version.
 
 ## 2.2.2
 

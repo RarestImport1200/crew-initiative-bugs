@@ -1,6 +1,6 @@
 # Frequently asked questions
 
-For Crew Initiative 2.2.2. Not answered here? [Open a report](../../issues/new/choose).
+For Crew Initiative 2.2.3. Not answered here? [Open a report](../../issues/new/choose).
 
 ### The Crew Initiative section of the wheel is empty.
 
