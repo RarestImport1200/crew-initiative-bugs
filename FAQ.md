@@ -44,7 +44,11 @@ Crew Initiative is built for the game's own jobs and goes by the primary skill o
 
 ### Does it work with other bot mods?
 
-Kubek's Advanced AI: tested together, works (it names Crew Initiative as supported). Other mods that change how bots behave can clash.
+- **Kubek's Advanced AI**: tested together, works (it names Crew Initiative as supported).
+- **PathFinding Overhaul**: does not work together with this mod - switch one of the two off.
+- **ImprovedBots**: not tested together. It has its own orders for looting, its own scooter rules and its own loadouts for the same bots - let only one of the two mods do the looting.
+
+Other mods that change how bots behave can clash.
 
 ### Multiplayer?
 
