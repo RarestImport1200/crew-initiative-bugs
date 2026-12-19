@@ -2,7 +2,18 @@
 
 Every released version of [Crew Initiative](https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015), the newest first. Found a bug or have an idea? [Open a report](../../issues/new/choose).
 
-[2.2.1](#221) · [2.2.0](#220) · [2.1.1](#211) · [2.1.0](#210) · [2.0.2](#202) · [2.0.1](#201) · [2.0.0](#200) · [1.2.4](#124) · [1.2.3](#123) · [1.2.2](#122) · [1.2.1](#121) · [1.2.0](#120) · [1.1.3](#113) · [1.1.2](#112) · [1.1.1](#111) · [1.1.0](#110) · [1.0.3](#103) · [1.0.2](#102) · [1.0.1](#101) · [1.0.0](#100)
+[2.2.2](#222) · [2.2.1](#221) · [2.2.0](#220) · [2.1.1](#211) · [2.1.0](#210) · [2.0.2](#202) · [2.0.1](#201) · [2.0.0](#200) · [1.2.4](#124) · [1.2.3](#123) · [1.2.2](#122) · [1.2.1](#121) · [1.2.0](#120) · [1.1.3](#113) · [1.1.2](#112) · [1.1.1](#111) · [1.1.0](#110) · [1.0.3](#103) · [1.0.2](#102) · [1.0.1](#101) · [1.0.0](#100)
+
+## 2.2.2
+
+**Hotfix: coming home while the boat moves, scooters – 19 Dec 2026**
+
+### Fixed
+
+- **Coming home while the boat moves** - a bot waited where the airlock had been when he set out for home, so the airlock did not open for him. He hung in the water until his order was taken off and given again. Now he waits in front of the door wherever the boat is.
+- **Scooters** - a bot with full pockets lost his scooter when he drew a weapon or a tool out of his belt. It goes into his toolbelt or backpack now, and one that falls all the same is picked up again as soon as there is room.
+
+Server and players need the same version.
 
 ## 2.2.1
 
