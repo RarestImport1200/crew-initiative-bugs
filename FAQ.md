@@ -38,6 +38,10 @@ Ctrl + middle click on an item out there or on a slot of an open container. Mark
 
 That's the game's standard warning for every mod that contains a C# plugin (code instead of just XML). The mod needs code to control the bots. It sends nothing anywhere and touches nothing outside the game - it only writes its own log and bug-report files into the mod's folder.
 
+### A class from another mod can't take an order.
+
+Crew Initiative is built for the game's own jobs. A modded class still works if its primary skill matches: weapons = security (fights, Escort, Arrest, Clear ...), medical = the field medic, helm = the captain. A class whose primary skill is none of these is treated like an assistant - it can mine, loot and start beacons, but not the orders only security or a doctor may take. Brand-new jobs, skills or orders that another mod invents are not supported. This is a Vanilla-class mod on purpose.
+
 ### Does it work with other bot mods?
 
 Kubek's Advanced AI: tested together, works (it names Crew Initiative as supported). Other mods that change how bots behave can clash.
