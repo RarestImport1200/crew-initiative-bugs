@@ -28,13 +28,13 @@ More answers: [FAQ](FAQ.md).
 ## How to report a bug
 
 1. Right after it happened, press **F3** and type `crewinitiative_bugreport`. You can add a short note: `crewinitiative_bugreport miner stuck at the airlock`.
-   The mod packs its log, the round summary and your mod settings into one ZIP and tells you where it is (in the mod's folder).
+   The mod packs its log, the round summary and your mod settings into one ZIP and shows in green where it is. On Windows usually here - paste it into the address bar of the Explorer: `%localappdata%\Daedalic Entertainment GmbH\Barotrauma\WorkshopMods\Installed\3852883015`. That is *not* the Steam folder.
 2. Open a **[bug report](../../issues/new?template=bug_report.yml)** - or, without a GitHub account, a thread in the Discussions on the [Steam page](https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015) (upload the ZIP somewhere and post the link).
 3. Say in one or two sentences what you ordered, what happened and what you expected, and drag the ZIP into the form.
 
 The ZIP shows what your crew was doing at that moment. Without it there is usually no way to find the cause.
 
-**The game crashed?** Attach `CrewInitiative_log.txt` from the mod's folder instead, together with the crash message.
+**The game crashed?** Attach `CrewInitiative_log.txt` from the same folder instead, together with the crash message.
 
 **Can you make it happen again?** Type `crewinitiative_trace on` first, let it happen, then make the report. If bots take a strange way, type `crewinitiative_nav` before the report: the mod's map of the place goes into the ZIP as well.
 

@@ -13,7 +13,7 @@ body:
     attributes:
       label: Mod version
       description: You find it in the game's mod list.
-      placeholder: "2.2.0"
+      placeholder: "2.2.1"
     validations:
       required: true
   - type: dropdown
@@ -77,4 +77,4 @@ body:
     id: zip
     attributes:
       label: Bug report ZIP
-      description: Drag the CrewInitiative_bugreport_....zip from the mod folder in here and wait until the upload is done. Screenshots are welcome too.
+      description: Drag the CrewInitiative_bugreport_....zip in here and wait until the upload is done. The console shows where it is, on Windows usually %localappdata%\Daedalic Entertainment GmbH\Barotrauma\WorkshopMods\Installed\3852883015 (not the Steam folder). Screenshots are welcome too.

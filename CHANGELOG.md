@@ -2,7 +2,23 @@
 
 Every released version of [Crew Initiative](https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015), the newest first. Found a bug or have an idea? [Open a report](../../issues/new/choose).
 
-[2.2.0](#220) · [2.1.1](#211) · [2.1.0](#210) · [2.0.2](#202) · [2.0.1](#201) · [2.0.0](#200) · [1.2.4](#124) · [1.2.3](#123) · [1.2.2](#122) · [1.2.1](#121) · [1.2.0](#120) · [1.1.3](#113) · [1.1.2](#112) · [1.1.1](#111) · [1.1.0](#110) · [1.0.3](#103) · [1.0.2](#102) · [1.0.1](#101) · [1.0.0](#100)
+[2.2.1](#221) · [2.2.0](#220) · [2.1.1](#211) · [2.1.0](#210) · [2.0.2](#202) · [2.0.1](#201) · [2.0.0](#200) · [1.2.4](#124) · [1.2.3](#123) · [1.2.2](#122) · [1.2.1](#121) · [1.2.0](#120) · [1.1.3](#113) · [1.1.2](#112) · [1.1.1](#111) · [1.1.0](#110) · [1.0.3](#103) · [1.0.2](#102) · [1.0.1](#101) · [1.0.0](#100)
+
+## 2.2.1
+
+**Hotfix: classes from other mods, Arrest and scooters – 19 Dec 2026**
+
+### Changed
+
+- **Classes from other mods** - a class the mod can't place now takes every order, like the assistant: Escort, Clear, Arrest, Field medic, all of them. Before, it was refused. A class is placed by its primary skill: weapons = security, medical = the doctor, helm = the captain, mechanical / electrical = mechanic and engineer. A class that can be placed keeps to its own work; a mechanic or engineer from another mod now finds "Activate beacon", "Repair hull" and "Overload the reactor" in the wheel too.
+
+### Fixed
+
+- **Arrest** - a bot without a melee weapon of his own said there was no stun weapon although stun batons were on board, and the order ended. He takes one now.
+- **Arrest** - whoever took a shotgun along often left without spare batteries for his stun baton.
+- **Scooters** - a weak battery no longer stays in the scooter when it is put back; it ran down over the rounds. The bot puts a charged one in and brings the weak one to a charging dock or the sub's batteries. On a long order it is swapped between two trips.
+
+Server and players need the same version.
 
 ## 2.2.0
 

@@ -1,6 +1,6 @@
 # Frequently asked questions
 
-For Crew Initiative 2.2.0. Not answered here? [Open a report](../../issues/new/choose).
+For Crew Initiative 2.2.1. Not answered here? [Open a report](../../issues/new/choose).
 
 ### The Crew Initiative section of the wheel is empty.
 
@@ -40,7 +40,7 @@ That's the game's standard warning for every mod that contains a C# plugin (code
 
 ### A class from another mod can't take an order.
 
-Crew Initiative is built for the game's own jobs. A modded class still works if its primary skill matches: weapons = security (fights, Escort, Arrest, Clear ...), medical = the field medic, helm = the captain. A class whose primary skill is none of these is treated like an assistant - it can mine, loot and start beacons, but not the orders only security or a doctor may take. Brand-new jobs, skills or orders that another mod invents are not supported. This is a Vanilla-class mod on purpose.
+Crew Initiative is built for the game's own jobs and goes by the primary skill of a modded class: weapons = security (fights, Escort, Arrest, Clear ...), medical = the field medic, helm = the captain, mechanical / electrical = mechanic and engineer. Since 2.2.1 a class that is none of these takes every order, like the assistant - it just isn't as good at it as a real officer or doctor.
 
 ### Does it work with other bot mods?
 
@@ -104,8 +104,8 @@ Alien ruins, boarding an enemy submarine that still fights (a beaten one counts 
 
 ### Something doesn't work.
 
-Press **F3** right after it happened, type `crewinitiative_bugreport` and [send the ZIP with a bug report](../../issues/new/choose). How it works step by step: [README](README.md).
+Press **F3** right after it happened, type `crewinitiative_bugreport` and [send the ZIP with a bug report](../../issues/new/choose). The console shows in green where the ZIP is, on Windows usually `%localappdata%\Daedalic Entertainment GmbH\Barotrauma\WorkshopMods\Installed\3852883015` (not the Steam folder). How it works step by step: [README](README.md).
 
 ### The game crashed.
 
-Then you can't type that command any more. Attach the file `CrewInitiative_log.txt` from the mod's folder to the bug report instead, together with the crash message. It holds what the crew did last and the list of your enabled mods.
+Then you can't type that command any more. Attach the file `CrewInitiative_log.txt` to the bug report instead (it lies in the folder named above), together with the crash message. It holds what the crew did last and the list of your enabled mods.
