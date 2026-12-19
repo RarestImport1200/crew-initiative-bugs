@@ -2,14 +2,14 @@
 
 This is the place for everything about the Barotrauma mod **[Crew Initiative](https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015)**. A free GitHub account is enough.
 
-**No GitHub account?** Join the **[Crew Initiative group on Steam](https://steamcommunity.com/groups/crewinitiative)** - it has forums for bug reports, questions and ideas.
+**No GitHub account?** You can also use the comments and Discussions on the **[Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015)**.
 
 | I want to ... | Go here |
 |---|---|
 | report a bug | [Bug report](../../issues/new?template=bug_report.yml) |
 | suggest something | [Idea](../../issues/new?template=feature_request.yml) |
 | know how something works | [FAQ](FAQ.md) |
-| ask or talk on Steam | [Steam group](https://steamcommunity.com/groups/crewinitiative) |
+| ask or talk on Steam | [Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015) (comments & Discussions) |
 | read what changed | [Changelog](CHANGELOG.md) |
 | get the mod | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015) |
 
@@ -29,7 +29,7 @@ More answers: [FAQ](FAQ.md).
 
 1. Right after it happened, press **F3** and type `crewinitiative_bugreport`. You can add a short note: `crewinitiative_bugreport miner stuck at the airlock`.
    The mod packs its log, the round summary and your mod settings into one ZIP and tells you where it is (in the mod's folder).
-2. Open a **[bug report](../../issues/new?template=bug_report.yml)** - or a thread in *Bug Reports* in the [Steam group](https://steamcommunity.com/groups/crewinitiative) (upload the ZIP somewhere and post the link).
+2. Open a **[bug report](../../issues/new?template=bug_report.yml)** - or, without a GitHub account, a thread in the Discussions on the [Steam page](https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015) (upload the ZIP somewhere and post the link).
 3. Say in one or two sentences what you ordered, what happened and what you expected, and drag the ZIP into the form.
 
 The ZIP shows what your crew was doing at that moment. Without it there is usually no way to find the cause.
