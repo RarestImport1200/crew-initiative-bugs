@@ -2,7 +2,18 @@
 
 Every released version of [Crew Initiative](https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015), the newest first. Found a bug or have an idea? [Open a report](../../issues/new/choose).
 
-[2.2.3](#223) · [2.2.2](#222) · [2.2.1](#221) · [2.2.0](#220) · [2.1.1](#211) · [2.1.0](#210) · [2.0.2](#202) · [2.0.1](#201) · [2.0.0](#200) · [1.2.4](#124) · [1.2.3](#123) · [1.2.2](#122) · [1.2.1](#121) · [1.2.0](#120) · [1.1.3](#113) · [1.1.2](#112) · [1.1.1](#111) · [1.1.0](#110) · [1.0.3](#103) · [1.0.2](#102) · [1.0.1](#101) · [1.0.0](#100)
+[2.2.4](#224) · [2.2.3](#223) · [2.2.2](#222) · [2.2.1](#221) · [2.2.0](#220) · [2.1.1](#211) · [2.1.0](#210) · [2.0.2](#202) · [2.0.1](#201) · [2.0.0](#200) · [1.2.4](#124) · [1.2.3](#123) · [1.2.2](#122) · [1.2.1](#121) · [1.2.0](#120) · [1.1.3](#113) · [1.1.2](#112) · [1.1.1](#111) · [1.1.0](#110) · [1.0.3](#103) · [1.0.2](#102) · [1.0.1](#101) · [1.0.0](#100)
+
+## 2.2.4
+
+**Chinese – 20 Dec 2026**
+
+### New
+
+- **Simplified and Traditional Chinese (简体中文 / 繁體中文)** - every text of the mod: orders, radio lines and settings. 13 languages now. Machine translated and not checked by a native speaker yet; corrections are welcome.
+- Whoever still has a separate Chinese translation patch for this mod switched on may see its texts instead - switch it off, it isn't needed any more.
+
+Server and players need the same version.
 
 ## 2.2.3
 
@@ -387,7 +398,7 @@ Only a new preview picture on the Workshop.
 - An officer could stand still for 20 s instead of fighting an enemy far off.
 - ID cards and headsets stay on bodies (an ID is still taken where a safe needs it).
 
-**New translations:** Brazilian Portuguese by **ReyxOrtusAuris** (thank you!), plus Russian and Simplified Chinese (machine-made – corrections welcome).
+**New translations:** Brazilian Portuguese, Russian and Simplified Chinese (machine-made – corrections welcome).
 
 New icons for Arrest, Prisoners, Escort and Team.
 
