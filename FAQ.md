@@ -95,6 +95,14 @@ Yes - the same mod. The server (or the host) needs it enabled, because the bots 
 
 That's the game's standard warning for every mod that contains a C# plugin (code instead of just XML). The mod needs code to control the bots. It sends nothing anywhere and touches nothing outside the game - it only writes its own log and bug-report files into the mod's folder.
 
+### Load order?
+
+It doesn't matter where Crew Initiative stands in your mod list: it only adds its own orders, texts and code and overrides nothing from the game or from other mods. For your other mods the game's own rule counts: when two of them change the same thing, the one higher up in the list wins.
+
+- **With Kubek's Advanced AI:** load Lua For Barotrauma first, as Kubek's page says. Crew Initiative may stand above or below.
+- **A patch for another mod** goes above the mod it patches.
+- **Multiplayer:** the server's list counts, whoever joins gets it in the same order.
+
 ### Which other mods fit?
 
 You need none of them.
