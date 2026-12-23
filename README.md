@@ -44,5 +44,5 @@ The ZIP shows what your crew was doing at that moment. Without it there is usual
 ## Good to know
 
 - One report per bug, please, and have a look whether it is [already there](../../issues?q=is%3Aissue).
-- Other mods: the ZIP lists them for you. Kubek's Advanced AI and Home & Harbor are tested together with this mod. PathFinding Overhaul does not work together with it. Other mods that change how bots behave can clash.
+- Other mods: the ZIP lists them for you. Kubek's Advanced AI, Home & Harbor and Enhanced Armaments are tested together with this mod. PathFinding Overhaul does not work together with it. Other mods that change how bots behave can clash.
 - Submarines and wrecks from the Workshop: please add the link. Most problems there come from the way the airlock is built.

@@ -107,7 +107,7 @@ It doesn't matter where Crew Initiative stands in your mod list: it only adds it
 
 You need none of them.
 
-- **Tested together, work:** Kubek's Advanced AI (it names Crew Initiative as supported) and Home & Harbor. Kubek's mod looks after the work on board by itself, so give your crew no standing orders there - only this mod's orders for outside.
+- **Tested together, work:** Kubek's Advanced AI (it names Crew Initiative as supported), Home & Harbor and Enhanced Armaments. Kubek's mod looks after the work on board by itself, so give your crew no standing orders there - only this mod's orders for outside. With Enhanced Armaments the bandits carry submachine guns and assault rifles: send more officers into a station, in good armor.
 - **Should work:** submarines, wrecks, weapons, creatures and classes from other mods. Not every one was tried - tell me if one makes trouble. The mod finds the way out of a sub from how it is built, not from its name; if the crew won't leave a certain one or doesn't find its way back in, send its name with a bug report.
 - **Neurotrauma, only partly:** the field medic stops bleeding and brings the fallen home, but gives no blood and can't operate.
 - **ImprovedBots, only partly** and not tested together: it has its own orders for looting, its own scooter rules and its own loadouts for the same bots - let only one of the two mods do the looting.
