@@ -21,6 +21,7 @@ This repository holds no mod files, only the reports.
 - **A bot doesn't do it?** He tells you why over the radio.
 - **Where are the settings?** Settings > Mod Settings > Crew Initiative.
 - **They should follow you?** Give them *Come with me* (Team ring).
+- **They take the wrong gear?** Choose it yourself: the equipment window (the fourth button at the top left, or the key L).
 - **They won't touch the friendly station?** On purpose. The two *Raid* settings allow it, they are off by default.
 
 More answers: [FAQ](FAQ.md).

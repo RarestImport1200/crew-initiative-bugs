@@ -13,7 +13,7 @@ body:
     attributes:
       label: Mod version
       description: You find it in the game's mod list.
-      placeholder: "2.2.4"
+      placeholder: "3.0.0"
     validations:
       required: true
   - type: dropdown
@@ -34,12 +34,15 @@ body:
         - Raid on a friendly station
         - Wreck or beaten enemy submarine (clear / loot)
         - Beacon station (clear / loot / activate)
+        - Alien ruin (clear / loot / scan)
         - Loot corpses
         - Loot marked items
         - Repair hull from outside
         - Fetch mission items
         - Overload the reactor
         - Retreat
+        - Handcuffs off
+        - Equipment window
         - Command wheel / orders don't show up
         - Settings
         - Something automatic (airlock, gear return, doors ...)

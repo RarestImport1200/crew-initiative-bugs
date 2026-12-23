@@ -2,7 +2,252 @@
 
 Every released version of [Crew Initiative](https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015), the newest first. Found a bug or have an idea? [Open a report](../../issues/new/choose).
 
-[2.2.4](#224) · [2.2.3](#223) · [2.2.2](#222) · [2.2.1](#221) · [2.2.0](#220) · [2.1.1](#211) · [2.1.0](#210) · [2.0.2](#202) · [2.0.1](#201) · [2.0.0](#200) · [1.2.4](#124) · [1.2.3](#123) · [1.2.2](#122) · [1.2.1](#121) · [1.2.0](#120) · [1.1.3](#113) · [1.1.2](#112) · [1.1.1](#111) · [1.1.0](#110) · [1.0.3](#103) · [1.0.2](#102) · [1.0.1](#101) · [1.0.0](#100)
+[3.0.0](#300) · [2.2.4](#224) · [2.2.3](#223) · [2.2.2](#222) · [2.2.1](#221) · [2.2.0](#220) · [2.1.1](#211) · [2.1.0](#210) · [2.0.2](#202) · [2.0.1](#201) · [2.0.0](#200) · [1.2.4](#124) · [1.2.3](#123) · [1.2.2](#122) · [1.2.1](#121) · [1.2.0](#120) · [1.1.3](#113) · [1.1.2](#112) · [1.1.1](#111) · [1.1.0](#110) · [1.0.3](#103) · [1.0.2](#102) · [1.0.1](#101) · [1.0.0](#100)
+
+## 3.0.0
+
+**23 Dec 2026**
+
+### New: the equipment window
+
+- You choose what the bots take along. The fourth button at the top left, or the key L, opens the window during a round: on the left the mod's orders, in the middle the bot with what he wears and carries, on the right what lies on board, things of other mods too, the better made ones with the glow the game gives them. Not offered, and never taken along: anything that belongs to a mission or is marked as stolen. Not offered either: grenades, materials, ID cards, and what lies in something set to "Ignore this".
+- Click a thing or drag it to its place; right click takes it out. Point at a pocket or at the suit to change what is inside: magazine, battery, flashlight, oxygen tank.
+- For the orders that bring things home the hands are a place of their own: for a crate at an outpost, a wreck, a beacon station or a ruin, for a cargo scooter everywhere but at an outpost. Left empty, looters take a crate along by themselves.
+- Every order has one setting for everybody and, where you want it, one for a single bot. "Copy to ..." takes it to other orders and bots, "Reset" undoes it. An order you never touch works as before, and "Custom equipment: off" at the top makes everything automatic without losing your settings.
+- The window says for how many bots it is enough. It warns when a tool the order needs is missing, or when a fighter gets little ammunition, with a button that adds it.
+- Before every trip the bots fetch what you have chosen, full ones first and of those the best made, refill what they have used up and leave out what you left out; a change counts from the next trip on. What isn't on board any more is replaced by the next best of its kind. What a bot lacks he says on the radio and goes all the same; only without a diving suit or its tank he stays on board.
+- With equipment chosen he has only that on him: the rest of his pockets and bag, his own things too, waits in the cabinets, and he gets his own back after the order or at the end of the round. A place you leave empty: he keeps his own hat, armor or bag on. Where the way leads through the water he puts on a suit even if you have chosen armor.
+- A sign marks what the bots don't use by themselves: syringe guns, flamethrowers, flares, the handheld sonar, a rifle scope, goggles that only show you something, and whatever is of no use to them in another mod. You can still give it to them; what is chosen automatically never has the sign.
+- The settings are saved with the campaign; saves from before load as they are. In multiplayer only the host opens the window, and whoever he ticks in there: for everybody else its button is grey.
+- A click beside the window shuts it. One click on the info tab's button changes over to that, and back. Crew list and chat on the left go on working while it is open.
+
+### New: alien ruins
+
+- Three new orders: "Clear ruin", "Loot ruin" and "Scan ruin". "Field medic", "Come with me", "Get ready", "Fetch mission items" and "Retreat" work there as at a wreck. "Site" in the command wheel shows a ruin within "Max. distance to wrecks", and the radio says when a mission wants it scanned or cleared.
+- The crew rides its scooters inside where there is room. Whoever goes there to loot, to scan or for a mission waits on board while something hostile is near the way over. Everybody takes a plasma cutter along as far as there are any (else a crowbar), and up to eight alien keys: trinkets, curios, ornaments. Keys lying about in the ruin are used too.
+- Doors in a ruin are never forced: they are opened with their button - also one somewhere else, or several in the right order - or with a key in their terminal. What lies behind one nobody can open is left; only somebody who is shut in cuts or pries his way out. Keys go into doors first, then into guardian pods, then into currents and gravity spheres on the way. A used one stays there.
+- Nobody swims through the reach of a running coil or the middle of a sphere, nor past a live turret until one of them has taken out its power cell: they go round it, or leave what lies behind. Only when nobody gets at that cell do they go through its line after all: on the only way home, to an unconscious crew mate, or after you on "Come with me".
+- A gravity sphere's rays make a diver sick. Whoever comes to one with a key to spare switches it off before he swims past; without one he goes round it where he can. At 35 % radiation sickness a bot goes home, and in again once it has worn off.
+- The power cell an officer takes out of a turret or a coil goes into his pocket and comes home with him.
+- With antirad on board the field medic takes up to three doses along into a ruin and gives one to whoever has 35 % radiation sickness or more, you and herself too.
+- Swarm creatures are burned with the plasma cutter, also off a mate they cling to; no shot is wasted on them.
+- "Clear ruin": the officers kill the guardians and switch the ruin off the way it is meant: pods with a key, turrets by the power cell in their generator, coils by their cell, a key or a shot at their sensors. Out of ammunition or keys they fetch more and go on. A machine nobody can switch off, or only through a long stretch of a turret's fire, stays on, and they say so.
+- "Loot ruin": once nothing hostile is left, the crew brings home what is in the chests, the displays and the guardians' bodies, and breaks the glass vats with the genetic material. What lies behind a shut door or beside a running machine is fetched once the door is open or the machine is out. Artifacts come last, and only in an artifact transport case with a charged battery; without one the crew says so and leaves them.
+- "Scan ruin", for the mission: each takes a scanner from the crate, hangs it up at a marked point, stays until it is done and goes on to the next; several share the points. Until the ruin is cleared they wait on board.
+- "Fetch mission items" brings the artifact out of a ruin's vault and a missing person's data pad.
+- Whoever lies unconscious in a ruin is helped first, and nobody goes home without him.
+
+### New: "Come with me" with a second task
+
+- Three more entries in the Team ring: "Come with me" + Escort, + Mining/Harvesting, + Field medic. He follows you as before, and covers you, mines or treats the wounded when there is a reason for it close by. The miner takes the ore and the plants within 20 m of you while you stay about one spot in the water.
+
+### New: the order "Handcuffs off"
+
+- When somebody of your own crew is in handcuffs - you, another player or a bot - "Handcuffs off" appears in the command wheel. The bot you give it to goes to him, wherever that is, and takes them off. Prisoners keep theirs. Taking a station's handcuffs off costs no reputation.
+
+### Far better: several officers in one place
+
+- In a station, on a raid or on foot in a wreck several officers get on far better side by side. They used to stop on one spot, each in the others' line of fire, nobody shooting. Now the nearest one goes on until his line is free and the others stay behind him, also when the enemy started the fight.
+- On "Come with me" against people in a narrow station they no longer crowd round you: two take the enemies' side, the rest the other one; the nearest goes on until his line is free, the others shoot from where they stand.
+- Swimming in front of one narrow opening, a creature right behind it, they take turns: one goes to where his line is free and shoots, the others make room behind him. Out of your sight it can still take a while.
+- A hostage in the line of fire hardly ever holds everybody up any more: one officer walks on until he has a clear shot.
+
+### New: every order for every class
+
+- Every crew member can take every order now: send a mechanic to clear a wreck, let an officer mine, take an engineer along as the field medic. He arms himself for it and puts the things back afterwards. The gear for the job has to be there, and he is only as good at it as his skills.
+- An order given to one crew member - on his own wheel, or picked with a right click - stays with him. From the general wheel it still goes to the class it is made for.
+- The setting "Classes keep to their own work" brings the old rule back; it is OFF by default now. A crew member without a gun whose ID card doesn't open the armory says so instead of going in empty-handed.
+
+### New: flashlights
+
+- Whoever goes out on one of the mod's orders gets a flashlight into his gun, if there is one on board and the gun has a place for it. It stays in there and burns whenever he holds the gun; only the battery is changed. Nobody wears one on the head unless you put it there.
+- Creatures in the water notice a burning flashlight from farther away. New switch "Use flashlights" (on).
+
+### New: on to the next mining place
+
+- When nothing is left where they are, the miners and their escorts go home together, unload, take full tanks and set off for the next place by themselves, until no ore is left within the search radius of the boat.
+- A mining trip is no longer ended by a clock ("I've been out here long enough, heading back"): "Max. time outside" is 0 = no limit by default now. Whoever had changed the number sets it once more.
+- Nobody sets out while the boat is under way. When she has stopped they look for work round the place where she lies then.
+
+### New: tanks and better gear
+
+- Before a trip on one of the mod's orders a bot changes a tank at 75 % or less for a full one: in the diving suit, the spare one, the plasma cutter. Used ones are brought to the oxygen generator or a tank shelf to be filled.
+- "Spare oxygen tanks per diver" and "Return when oxygen drops below" count for every order out in the water now, not only for miners, cave teams and the field medic: officers and looters stayed out there until the tank was empty. With no full tank left on board they say so and stay.
+- Better made oxygen tanks and batteries hold up to 30 % more and are taken first now. So are better made tools, stun batons and stun guns, unless they lie too far away.
+
+### Fixed: mining and caves
+
+- Miners and their escort stay together: a miner who says that he is waiting really waits, the escort stays with the miners he set out with, also with two teams at two places, and brings them home when he has to turn back.
+- A mining trip is no longer called off because the escort fights or the medic treats somebody, and nobody waits for a mate you play yourself or have given another order.
+- Each kind of ore goes to whoever has a stack of it already, in a toolbelt or backpack too. The last piece cut loose comes home too.
+- When an escort goes down, the miners go home, and one of them brings him along if no medic is near. A miner who lies unconscious out there no longer holds up the others trip after trip.
+- A miner who waits on board for his cover stands still. He could run against the airlock's sea door until it opened and the sea came in.
+- A miner first mines the ore round him, also when the boat has moved meanwhile. And everybody swims home straight to where the boat is now, not past the place where she had been.
+- Far from the boat everybody turns round early enough for his air to last, and a cave's gas vents no longer send anybody home with more than half a tank.
+- A miner swims over to the ore or the plant he has cut loose and picks it up there. What falls into the depths is left alone, and what nobody can get at isn't chosen again and again.
+- A miner in an exosuit puts ore into its ten pockets too. The piezo crystals of the Great Sea are left alone, and so is another mod's ore that fits no pocket.
+- Ice: once a block is cut everybody swims on at once, and whoever turns for home short of air or hurt no longer finishes cutting first. Drifting ice is swum round where it is now. The crew keeps a meter and a half away from ice and crystal spikes where there is room, and cuts those in the way.
+- Narrow spots: the crew swims straight through instead of left and right in front of them. On the way home nobody presses against a rock's edge or your own boat any more, and whoever is caught in a gap of a hull or rock, or under a wreck's ceiling, gets himself out.
+- Out in the water the crew swims round your boat's guns and her propeller instead of getting stuck there. With the engine running, whoever came close to the stern was held against the hull until it stopped. And with "Come with me" beside your boat nobody is given a place right at her plates any more.
+- Whoever swims after you, an officer or a miner who keeps moving, or to ore far back in a cave, no longer loses the way for 15 seconds, hangs at a sharp bend or gives up after 20 seconds.
+- Several miners spread out, each to a vein of his own. Looters, escorts and medics keep out of the beam of a miner at work, and two miners side by side no longer push each other away.
+- Officers fight at once what comes for them or a mate.
+- "Clear cave": what one officer has looked at counts for all of them, and they go home together. "Cave's clear" and "Nothing left out here" are only said when it is true, and when nobody can get to the last creatures or eggs, the officer says that.
+- "Hunt" and "Clear cave" given to different crew members at the same time: each does his own order. A badly hurt officer stays on board until he is well enough, on an escort too.
+
+### Fixed: "Come with me"
+
+- In a station two of them walk in front of you and the rest behind, at your pace, instead of running, stopping and running again. They no longer run against a wall you stand beside or hang at the head of a ladder.
+- A crew mate who stands at a shut door you are walking towards opens it for you. Locked doors, doors set to "Ignore this", your own airlock, a wreck's doors and doors with water or a fire behind them stay shut.
+- An assistant with a gun covers you, instead of swimming to the nearest officer.
+- A badly hurt follower goes home from a docked station too. One whose air runs low puts his spare tank in, or goes home for a fresh one and comes back.
+- Every follower has a bandage of his own, and mechanics, engineers and the captain take their things on the second trip too.
+- The medic stays with you and your troop, also when you are down, with a spare tank when you wear a suit. She leaves you only for one of the troop who lies unconscious or for somebody within 30 m of you.
+- An unconscious crew mate is brought home by the officers, a mechanic or an engineer too, also when a fight comes in between.
+- In singleplayer the order is still on after a level change or a loaded save. Given on a crew member's own wheel it no longer turns into "Escort".
+
+### Fixed: fights
+
+- No more rounds into decks, walls and shut doors at somebody behind them, nor from your boat into the wall of a docked station. An open door no longer counts as a wall: officers take on what they see through it.
+- Nobody fights or shoots at a creature through your submarine, a wreck, a station or a rock any more: they swim round it. In open water an officer shoots at a creature right at him instead of only holding the gun.
+- A crew member with a creature after him in the open water swims straight to the nearest officer, at full speed.
+- Automatic guns: an officer stays on the trigger while the line is free, no more single shots. With one of the crew in the line he holds back as before.
+- Fewer hits among the crew: officers mind mates beside the line of a heavy machine gun too, and hold their fire at living wrecks and nest eggs while one of you is in the line. The field medic stands behind every officer who shoots past her.
+- "Clear wreck": an officer no longer breaks off a fight for 20 seconds because he has met that creature before, and the second officer in the room fights too.
+- A creature inside a wreck or station counts as near: no badly hurt officer waits beside it to be patched up, and nobody gets on his scooter in the middle of a fight. One right in front of the airlock is no longer ignored by the officer coming out.
+- Falling back from too many creatures: the crew goes out again as soon as what drove it home is dead and everybody is well. It leaves officers alone who follow you or stand guard.
+- The Viperling counts as one of the big ones that are never fought. And a stray shot from a mate no longer turns an assistant against him.
+- An officer with two guns uses the one he can shoot with, and keeps the better one as long as there is ammunition for it.
+- Whoever can't get at a gun for a moment tries again now, instead of setting out without one. Rubber shells are packed only when there is nothing else. Officers who pack at the same time each get their share. And "There isn't much ammunition on board" no longer comes with a full armory.
+- Officers take the helmet together with the gun, instead of going back for it.
+
+### Fixed: wrecks and stations
+
+- "Fetch mission items": the bot opens a wreck's hatches and doors on his way himself, swims a long way round to its end, and takes up a crate again that he put down for a door. He leaves what lies deeper than his suit can take.
+- "Fetch mission items", "Loot marked items": things are no longer given up because the bot had to wait or fight in between, or because one creature was in the wreck for a few seconds. With something hostile in there the crew waits on board, or turns round on its way, and sets out by itself once it is clear.
+- "Loot corpses": shut doors and hatches of a wreck are opened too, a rock in a cave is swum round, and what doesn't fit into one bot's pockets is left for the others. A body or a cabinet in a wreck's tightest rooms is reached from inside. With something hostile near him or in the wreck he waits on board until it is clear and fetches the rest then.
+- "Clear wreck": when nobody can get to the last enemies, or to the brain of a living wreck, the officers say so after about a minute, name the room and come home. "Clear outpost" with several enemies behind doors nobody can open ends after two and a half minutes instead of seven.
+- "Clear wreck": officers get at the brain of a living wreck far better: they swim right into its room, look for a free line and shoot it.
+- Open ways into wrecks, beacon stations and beaten enemy boats no longer count as walled up beside a slanted wall or a narrow hatch. Nobody hesitates in front of an open hatch any more, and whoever can't get out says so on the radio.
+- A wreck's door that doesn't give is tried twice, then the officer goes another way.
+- Hardened and dementonite crowbars count as crowbars: bots take them along for a wreck's doors.
+- "Clear wreck", "Clear outpost": a badly hurt officer turns round at once, on the way over too, and goes back in with fresh ammunition once he is patched up.
+- "Clear wreck" for an officer who is over there already: with a loaded gun he begins at once, instead of trying for minutes to fetch things from your boat. "Escort", "Clear cave", "Hunt" and "Mining/Harvesting" told in there get him out of the wreck. And nobody sets out any more for a wreck the others are through with.
+- "Get ready": an officer you then give "Clear wreck" or "Clear outpost" himself really sets out; before, he could stay in the airlock.
+- Fixed a crash while officers clear a station. Shut doors in wrecks no longer open by themselves. A bot without a tool who is shut in on his way home pulls the door open by hand, slowly.
+- Several looters: nobody's order is over any more ("Nothing left worth taking") while the big things, the ID cards and the safe are still over there. Whoever has nothing to do waits on board and goes out again with the others, also when hostiles are back in the wreck. Two bots no longer set out for the same thing, one who gets stuck tries another way, and nobody waits for minutes for doors nobody can open. And no cabinet is marked "Ignore this" with the big things still in it.
+- "Loot wreck" on top of another order: until the wreck is clear and its doors are open the bot goes on with the other one. With "Fetch mission items" as well, a mission's crate comes home first, also when he has a crate of loot in his hands.
+- A crate for the loot is always an empty one that lies free on the floor, on board as well as out there: never one with something in it, one off a shelf or one inside anything. After the order it is put back on the floor, empty.
+- Bigger things, a rifle for instance, are no longer left behind because of full pockets, and a looter puts his scooter away for them. A crate or a cargo scooter that he puts down at a door or loses in a fight he takes up again, and the scooter keeps its battery. When his order ends, the loot in it is stowed first, by the next free looter if you need him elsewhere.
+- A looter whose pockets are full of his own things says so before he sets out, or at the first box or body where nothing fits. Make room or give him a bag within two minutes and he goes by himself, otherwise his order ends. Before, he swam over again and again and never told you why. And nobody calls a place "still crawling with hostiles" any more when it is clear and your boat has only just come back to it.
+- "Loot wreck" and "Loot outpost" leave what a mission wants where it is: use "Fetch mission items".
+- Out of wrecks and stations, too, an artifact comes home only in an artifact transport case with a charged battery, also one you have marked. Before, a bot carried it in his bare hands, and it burned, shocked or maddened the crew on board. Without a case the crew says so and leaves it.
+- The wreck orders stay with the wreck your crew is at, also when the boat comes nearer to another one. A mission's enemy boat is no longer taken for a beaten wreck right after loading.
+- Bad air in a dry abandoned station: looters put on a diving suit instead of staying on board.
+- When a room burns in a station or a wreck, bots on one of the mod's orders leave it by themselves and wait in front of the fire, instead of walking into it after you, for loot, for first aid or on their way home. With no enemy about, one of them puts it out if he has a fire extinguisher on him or finds one there. Called home, they run through a small one that nobody puts out. New switch "Put out fires in the way" (on).
+- Whoever is shut in by the flames runs through them while the fire is small, else he keeps as far away as he can. Whoever lies unconscious in a burning room is pulled into the next one and treated there, as long as the flames haven't reached him.
+- After "Retreat" out of a station with enemies left in it, whoever has nothing to shoot goes home past them. Before, he could stay in there.
+- Somebody with a flamethrower counts as armed, for "Arrest" and on a raid, and on "Come with me" whoever is near him and has a clear shot takes him on first.
+- An officer whose pockets were full of loose shells kept swapping crowbar and gun in his hands and never left the boat. Fixed.
+- Raids on friendly stations (off by default): the question comes together with the order, and the raid orders carry a yellow warning sign until you have agreed. With too few officers they say how many guards there are instead of just standing there.
+- "Overload the reactor" takes the emptiest fuel rod that is enough, not the most precious one on board.
+- Less stutter while bots are in a wreck or a beacon station and the boat is moving, when several set out together, and on big boats with thousands of things on board.
+
+### Fixed: arrest, prisoners, beacon stations and the hull
+
+- "Arrest": with few stun batons on board everybody gets one before anybody gets two. An officer you give something else in the meantime lets go of the man and goes on with the arrest afterwards, and nobody stays for good behind a shut door from his target.
+- "Arrest" in a station where people live: nobody is shot there any more. Outnumbered and badly hurt the officers fall back - the same with "Arrest: never shoot to kill" on - and too many guards to take alive is found out before the station turns on you.
+- "Bring prisoners to the sub" waits for a "Clear" or "Arrest" that is still going on. Somebody he can't get to is left after about a minute, and he says so. An officer you call away leaves his hostage to the next one. And nobody is put down in your own airlock any more.
+- Whoever pulls a prisoner, a dead or an unconscious crew mate along no longer hangs under a stair with him for the rest of the round. And freed hostages do what you tell them, also one who had found no way to the sub.
+- Since the game's update of 21 December a hole in your hull some rooms away kept bots in the station you are docked at, officers from bringing prisoners aboard, the field medic from somebody unconscious in the airlock and the welder from his tool. Fixed.
+- Beacon stations: medics, followers and whoever fetches marked items get through the doors by themselves, also while there is no power. Nobody shuts the airlock in front of the one behind him any more.
+- "Activate beacon": they turn back when something hostile turns up in the station, but not for a creature that only swims past, and a fight no longer makes them give up a repair.
+- "Activate beacon": they take a wrench and a screwdriver from your boat along, as they were always meant to: repairs over there no longer depend on what somebody happens to carry, and the tools go back into their cabinet afterwards.
+- "Repair hull from outside": short of air or welding fuel the bot comes in for a full tank and goes out again, until the hull is tight or he can do no more. A hole he couldn't get out to is tried again, one behind a docked station isn't given up halfway, "watertight again" is only said when it is true, and he follows the boat when it drifts. Told so out in the water, he comes home for what he lacks and goes on.
+
+### Fixed: first aid and carrying
+
+- CPR works wherever you look. Outside your picture a bot only knelt there, and the crew mate suffocated in his hands. And a field medic who is called away from it no longer drags him along, nor does she leave him on your boat to fill up her bag.
+- CPR is given only where the unconscious can breathe: under water he gets a full tank first or is taken home, and on your boat a diving suit with no air left comes off him. Crew without medical training give it only to somebody who lacks nothing but air: with a wounded one every push did more harm than good.
+- The wounded come first: a field medic who searches dead creatures leaves them the moment somebody needs her.
+- Several of you unconscious and only one field medic: everybody gets first aid before she begins CPR or takes one of them home. She stays with the one she has begun with, on your boat too, unless somebody else would die meanwhile whom she can still save.
+- Nobody wastes medicine any more on a crew mate who is turning into a husk already, the doctor on board included, and nobody carries him onto your boat: nothing stops it at that point. And a field medic always takes up to two doses against the infection along, half of what there is on board (with husks near the boat up to six). Before, she had none with her unless husks were close while she packed.
+- She goes out for everybody of the crew who lies unconscious out there, not only for those with one of the mod's orders: for you too, also with "Radio call when somebody is down" off.
+- The game's order "Heal and Rescue" works out there too: whoever you give it to in the water, a wreck, a beacon station or a ruin treats the crew mate who lies unconscious there, brings him home and, if there is no doctor on board, goes on treating him there.
+- With bandits about she gets to the officer on the ground, instead of being drawn into fights.
+- A dead or unconscious crew mate is no longer lost on the way home. The medic keeps hold of him when a creature turns up, and fetches him again after a fight or when he has slipped from her hand. When everybody is called home ("Retreat", too many creatures), he is brought along, also when a bite has torn the two apart.
+- A crew mate who is being carried is yours as soon as you take hold of him: the bot lets go.
+- The airlock and the doors inside the boat wait for the one who is being pulled as well, and nobody stands in front of the airlock for up to 30 seconds with him in his arms, or gets stuck with him in the docking hatch. He is brought all the way to the medical storage, or to a dry room if that one is flooded.
+- The field medic also looks after whoever of you lies unconscious in your own airlock. While others want through she takes him out first and treats him in the boat. Everybody else on board stays with the game's own care (or Kubek's Advanced AI).
+- Field medics turn for home together with the one they went with, on scooters too.
+- Whoever takes an unconscious crew mate home stops his bleeding first, with what the two of them carry, and waits a few seconds for a medic who is nearly there.
+- Whoever your bots have brought home unconscious is no longer given up on board: your medical doctor treats him with CPR and with the medicine in your cabinets until he wakes up. Your orders come first. New switch "Doctor looks after the rescued" (on). (Not with Kubek's Advanced AI.)
+- No diving suit left for the field medic: she stays on board, looks after whoever she has brought in, and tries again.
+- Somebody whose diving suit won't hold at the depth you send him to says so at once and stays on board. Before, he packed for half a minute and then said he couldn't find one. Miners look again every half a minute and leave ore alone that lies too deep for their suit, and officers no longer report a cave clear that they never got to.
+- An officer who stops to be patched up by the field medic beside him no longer waits for nothing: she comes at once, instead of going past him to somebody farther off.
+- A bot who treats himself on board uses one bandage and lets it work, instead of up to four in a row. Now and then one stopped treating himself for the rest of the round: fixed.
+
+### Fixed: the airlock
+
+- With an escort: the miners wait on board until he is ready, he goes out first and they right behind him.
+- Whoever came home with hardly any air left could stand still in or behind the airlock for half a minute. Fixed.
+- Too many creatures in front of a team in the airlock: the outer door stays shut. And with a creature inside the boat the officer goes back in to fight it instead of being shut in.
+- Coming home the crew no longer stands in the flooded airlock for a minute because somebody bleeds, hangs somewhere outside or has stopped in the doorway.
+- The airlock no longer opens to the sea while somebody of your crew - or you - stands in it without a diving suit, or a prisoner is being led through it. A bot who stands there steps into the next room after 10 to 30 seconds, also one you told to wait in the airlock - he stays in that room then. If the boat has no other airlock, those outside are let in all the same when their air runs out, or after a minute when somebody lies there whom nobody helps - never while it is you.
+- In the narrow airlocks of Kastrull, Venture and Hemulen the inner door no longer shuts on a bot who has just come in.
+- Bots stuck beside the airlock's outer door no longer open it to free themselves and flood the boat.
+- An airlock with a broken door, or with its outer door set to "Ignore this", isn't used. If there is no other one, the crew stays on board and says so.
+- Undocking while a bot was at the docking hatch no longer leaves it open to the sea. On boats whose docking hatch is in the airlock (Dugong, Wallaby) the airlock works after docking and undocking, and docking the Dugong meanwhile no longer lets the sea into the station.
+- The airlock no longer opens again and again for a bot who has been called away, or stays open for one who repairs something in it.
+- Workshop boats with something tagged "airlock" on board: bots notice again that they are back home.
+
+### Fixed: scooters and gear
+
+- Two-handed things are back in both hands after a ride on the scooter: plasma cutters, shotguns, rifles, submachine guns.
+- Officers with an assault rifle, an autoshotgun or another gun that fits no pocket ride their scooters too, with the gun on their back.
+- Beside somebody who swims without a scooter, escorts, second officers, field medics and followers swim too, and ride only to catch up.
+- With full pockets a bot no longer lets go of the gun or the scooter in his hands when he picks up one more thing.
+- An empty scooter battery is changed between two trips too, and a bot whose scooter was gone when he came for it gets another one later.
+- A bot who is called away on his way to a diving suit, a tank or a tool - by a fight or another errand - goes for it again, instead of going without it. And in a diving suit with less than half a tank he no longer says "I can't find a diving suit" beside a shelf full of tanks.
+- After an order the gear goes back even when another order, a fight or ore to put away comes in between. Diving suits no longer end up on the floor between two trips, nor does an officer's assault rifle or autoshotgun the moment his order is over.
+- What is a bot's own stays his: what you pick up for him while you play him, his own plasma cutter or crowbar, his bandages and magazines when he unloads. What you take out of his inventory out there stays where you put it.
+- Nobody swims out with something in his pocket that explodes in water.
+- Exosuits: a bot takes one only when no other suit on board holds the depth, looks after its tank and its fuel rod and comes home before either is empty. Thorium and fulgurium rods and the last loose rod on board are left for the reactor. And "Activate beacon" and "Overload the reactor" no longer take the rod out of an exosuit.
+
+### Fixed: orders and the command wheel
+
+- The crew says why it isn't moving: for whom or for what it waits on board, or that somebody on "Come with me" finds no way to you. When several set out, go in or come back together, one says it for all. And the last word of an order fits what happened: what had to stay behind, no diving suit, low air.
+- "Follow", "Wait", "Return" and "Come with me" count at once, also for a bot who is out there on one of the mod's orders. Low on air he comes in for a full tank first. Take the order off and he goes on with his job; on "Return" he puts his gear back and stays.
+- An order taken off out there, and one of the game's given instead ("Fix Leaks", "Operate Reactor"): the bot comes home first and begins then.
+- Whoever you call away no longer holds up the others: they stop waiting for him and take over what he was after.
+- An order ends properly when the one who gave it is dead, unconscious or out of earshot.
+- "Ignore this" is respected in more places: a wreck's doors and containers, pieces of the hull, a beacon station's wires, reactor and sonar, tools, and the cabinets, lockers and racks of your own boat.
+- At vents, the propeller, ice spikes and on ladders the mod only helps bots on its own orders now.
+- If you take over a bot the mod is just freeing from a tight spot, you are no longer pushed about.
+- With Ctrl held the command wheel opens again in front of a terminal, a pump or a door.
+- A ring of the wheel with more than nine entries opens wider; the keys 1 to 9 and 0 pick the first ten.
+
+### Fixed: multiplayer
+
+- Joining a dedicated server with a password again, or after a lost connection, could end with "Client did not properly request authentication". Fixed.
+- The chat names the order that was really given, and a finished order leaves everybody's crew list.
+- An order of the mod that the game gave to another player goes on to a bot, and "Retreat" works whoever got it.
+- Marks, signs on emptied containers and a beacon station's orders, wires and sonar show the same for every player, also for whoever joins a running round. Prisoners are brought to the room of whoever gave the order.
+- The raid orders are only on the wheel of whoever may give them, and nobody else cancels the host's open warning.
+- Server game mode "Mission": an abandoned station is recognized, so clear, loot, arrest and get ready work there.
+
+### Settings and texts
+
+- At the first start a small hint says that Crew Initiative is on and where its orders are. It comes only once.
+- All texts gone through in all 13 languages.
+- "Spare magazines" says what an officer takes along, now also in caves, on a hunt and as an escort. The default is 6 instead of 3, because some guns got twice the number before. Whoever had changed the number sets it once more.
+- Numbers in the settings can be typed in. What Ctrl + middle click on an item says on the screen is in your language now.
+- "Mining speed" counts with the plasma cutter too: below 1 and at 1.25 it did nothing for ore.
+- "Put gear back after an order" off: a bot whose order ends out there comes home all the same and keeps his things. "Help bots that get stuck" off: nobody is helped off a ladder either.
+- "Bots with orders loot trash cans too" (off by default): nobody leaves an arrest or a patient for a trash can any more.
+- "Use underwater scooters" switched off while somebody rides one: he gets off.
+- A fault inside one of the mod's orders no longer takes the whole game down: the game goes on, and the bug report has it.
+- Bug report: the log of the game before goes in too, and the host's report has his server's log.
 
 ## 2.2.4
 
