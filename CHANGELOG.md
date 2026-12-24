@@ -2,7 +2,30 @@
 
 Every released version of [Crew Initiative](https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015), the newest first. Found a bug or have an idea? [Open a report](../../issues/new/choose).
 
-[3.0.0](#300) · [2.2.4](#224) · [2.2.3](#223) · [2.2.2](#222) · [2.2.1](#221) · [2.2.0](#220) · [2.1.1](#211) · [2.1.0](#210) · [2.0.2](#202) · [2.0.1](#201) · [2.0.0](#200) · [1.2.4](#124) · [1.2.3](#123) · [1.2.2](#122) · [1.2.1](#121) · [1.2.0](#120) · [1.1.3](#113) · [1.1.2](#112) · [1.1.1](#111) · [1.1.0](#110) · [1.0.3](#103) · [1.0.2](#102) · [1.0.1](#101) · [1.0.0](#100)
+[3.0.1](#301) · [3.0.0](#300) · [2.2.4](#224) · [2.2.3](#223) · [2.2.2](#222) · [2.2.1](#221) · [2.2.0](#220) · [2.1.1](#211) · [2.1.0](#210) · [2.0.2](#202) · [2.0.1](#201) · [2.0.0](#200) · [1.2.4](#124) · [1.2.3](#123) · [1.2.2](#122) · [1.2.1](#121) · [1.2.0](#120) · [1.1.3](#113) · [1.1.2](#112) · [1.1.1](#111) · [1.1.0](#110) · [1.0.3](#103) · [1.0.2](#102) · [1.0.1](#101) · [1.0.0](#100)
+
+## 3.0.1
+
+**24 Dec 2026**
+
+### Fixed
+
+- Equipment window: a bot no longer takes the genes out of his advanced gene splicer when a loadout is chosen for him. They stay in it and keep working. (Genes that already ended up in a cabinet or a pocket: put them back in through his health window.)
+- Equipment window: a bot whose tools are in his own toolbelt no longer puts the belt away with all of them and then fetches them out of the cabinet again when the loadout has another bag. What the loadout needs stays with him, the rest goes away with the belt, and afterwards everything is back in it.
+- Equipment window: look into a bot's inventory while he is on an order with a chosen backpack, and his own tools no longer go into the cabinet together with that backpack afterwards. He keeps them.
+- "Arrest", given for somebody hostile at a friendly station, no longer turns into the question about a raid when he is dead or already in handcuffs before the officers get there.
+- After you have said Yes to a raid with too few officers, "Arrest" stays in the command wheel while the first one waits for more, so that you can give it to the others.
+- "Overload the reactor": whoever has done it stays on board afterwards. A "Loot outpost" he had been given before took him straight back into the station while its reactor was about to blow.
+
+### Changed
+
+- "Overload the reactor" is there at every abandoned outpost now, not only when a mission wants the reactor gone, and at hostile stations too if the setting "Treat hostile stations like abandoned ones" is on. It works as before: clear the place first, give the order, the bot makes the reactor blow and everybody goes home. Then undock. Not offered at friendly stations, at your own ones or while hostages are still inside, nor where whoever built the station has locked its reactor.
+- "Arrest" wears the yellow "!" too while you are docked to a friendly station and the raid setting is on: like "Clear outpost" and "Loot outpost" it would be a raid, and asks before anybody goes.
+
+### Together with other mods
+
+- Miners leave alone what only looks like an ore or a plant. Dynamic Europa and Barotraumatic have pieces with a creature inside that comes out at whoever swims up to them, and some of them never come loose: a miner stayed at such a piece until his air ran low.
+- A diving suit without a place for an oxygen tank, as some mods have them, is no longer taken for a trip and no longer offered in the equipment window.
 
 ## 3.0.0
 

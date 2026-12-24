@@ -1,6 +1,6 @@
 # Frequently asked questions
 
-For Crew Initiative 3.0.0. Not answered here? [Open a report](../../issues/new/choose).
+For Crew Initiative 3.0.1. Not answered here? [Open a report](../../issues/new/choose).
 
 **A bot doesn't do it?** He tells you why over the radio - read the radio first. What every order does: [All orders](#all-orders).
 
@@ -156,7 +156,7 @@ Ore and plants, through cave tunnels too; ice in the way is cut. Your mission's 
 - **Scan ruin** - sets up the mission's scanners, one place after the other.
 - **Get ready** - they arm up and wait at the door for your word.
 - **Repair hull from outside** - welds your sub's outer hull, only there while it leaks. It takes a welding tool with fuel and a diving suit on board. He welds every damaged piece to full health, one after the other, and comes in when something hostile comes near - use it when it is quiet out there. Walls between rooms are not his job.
-- **Overload the reactor** - the one of an abandoned outpost, when a mission wants it destroyed.
+- **Overload the reactor** - the one of an abandoned outpost, with or without a mission. Clear the place first; then everybody back to the sub, and undock.
 
 **Combat**
 
