@@ -9,6 +9,7 @@ This is the place for everything about the Barotrauma mod **[Crew Initiative](ht
 | report a bug | [Bug report](../../issues/new?template=bug_report.yml) |
 | suggest something | [Idea](../../issues/new?template=feature_request.yml) |
 | know how something works | [FAQ](FAQ.md) |
+| talk with other players, show your clips | [Discord server](https://discord.gg/XpCnZ33BjM) |
 | ask or talk on Steam | [Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015) (comments & Discussions) |
 | read what changed | [Changelog](CHANGELOG.md) |
 | get the mod | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3852883015) |
